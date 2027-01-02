@@ -2,7 +2,7 @@ fastapi==0.170.10
 uvicorn[standard]==0.58.0
 httpx==0.29.0
 pillow==13.1.0
-ultralytics==8.4.272
+ultralytics==8.4.273
 torch==2.16.0
 torchvision==0.29.2
 clip @ git+https://github.com/openai/CLIP.git
